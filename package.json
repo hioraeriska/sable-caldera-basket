@@ -1,0 +1,1 @@
+{"description":"Live prediction-market sibling basket bot for predicted.gg","engines":{"node":">=22"},"name":"sable-caldera-basket","private":true,"type":"module","version":"1.0.0"}
